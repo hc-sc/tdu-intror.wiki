@@ -4,5 +4,5 @@ The PHAC Training and Development Unit first published their Introduction to R c
 
 Since then, our course has been administered annually (or biannually) to professionals from across the country, with a ton of positive feedback! 
 
-![IntroR2021 Evaluation Infographic](IntroR2021_Evaluation.pdf)
+![IntroR2021Evaluation](<script src="https://infograph.venngage.com/js/embed/v1/embed.js" data-vg-id="FGqUQWFRtIo" data-title="Intro R feb2022" data-w="500" data-h="1344" data-multipage="true"></script>)
 
